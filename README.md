@@ -3,7 +3,7 @@
 
 **An ML-powered web application that estimates a student's mental health score based on social media usage, lifestyle habits, academic routine, sleep, and perceived stress.**
 
-[![Live Frontend](https://mindmetric-hl18.onrender.com)
+[![Live Frontend] https://mindmetric-hl18.onrender.com
 [![Backend API](https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge)](https://mindmetric-ai-d73g.onrender.com)
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)](https://www.python.org/)
 [![Scikit-learn](https://img.shields.io/badge/ML-Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)](https://scikit-learn.org/)
